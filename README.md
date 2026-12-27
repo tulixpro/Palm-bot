@@ -6,7 +6,7 @@ Ein deutschsprachiger Discord-Bot zur Organisation eines Roblox-Roleplay-Servers
 
 ### Spieler
 - `/profil`: Roblox-Name und Funkrufname speichern
-- `/notruf`: RP-Notruf mit Ort, Beschreibung und Priorität an die Leitstelle melden
+- `/notruf`: RP-Notruf mit Ort, Beschreibung, Priorität und Zuständigkeitsbereich (Polizei, Feuerwehr, Rettungsdienst oder alle Bereiche) an die Leitstelle melden
 - `/whitelist`: Fraktions-/Whitelistbewerbung einreichen
 - `/fahrzeug`: RP-Fahrzeug mit Kennzeichen registrieren
 - `/würfel`: W20 für RP-Situationen
@@ -14,8 +14,10 @@ Ein deutschsprachiger Discord-Bot zur Organisation eines Roblox-Roleplay-Servers
 ### Leitstelle und Dienst
 - `/dienst`: Dienstbeginn und Dienstende
 - `/status`: Verfügbar, im Einsatz oder Pause
-- `/dienstliste`: aktive Einheiten anzeigen
+- `/dienstliste`: aktive Einheiten mit gespeichertem Status anzeigen
+- `/leitstelle`: kompakte Übersicht offener Einsätze und aktiver Einheiten
 - `/einsatzliste`: offene RP-Einsätze anzeigen
+- `/einsatzstatus`: Einsatz auf Zugewiesen, Auf Anfahrt, Vor Ort oder In Bearbeitung setzen
 - `/einsatzzuweisen`: Einsatz einer Einheit zuweisen
 - `/einsatzabschluss`: Einsatz mit Abschlussbericht schließen
 
@@ -30,7 +32,7 @@ Ein deutschsprachiger Discord-Bot zur Organisation eines Roblox-Roleplay-Servers
 - `/serverinfo`: Server- und Bot-Informationen
 - `/hilfe`: Befehlsübersicht
 
-Daten werden lokal in SQLite gespeichert.
+Daten werden lokal in SQLite gespeichert. Beim Start ergänzt der Bot ältere Datenbanken automatisch um die neuen Felder für Einsatzbereiche und Einheitenstatus.
 
 ## Lokal starten
 1. Python 3.11 oder neuer installieren.
