@@ -218,8 +218,8 @@ async def einsatzabschluss(i, einsatz_id: int, bericht: str = "Kein Bericht"):
     await log_to(i.guild, f"Einsatz #{einsatz_id} abgeschlossen: {bericht[:500]}")
 
 
-@app_commands.choices(neuer_status=[app_commands.Choice(name="Zugewiesen", value="Zugewiesen"), app_commands.Choice(name="Auf Anfahrt", value="Auf Anfahrt"), app_commands.Choice(name="Vor Ort", value="Vor Ort"), app_commands.Choice(name="In Bearbeitung", value="In Bearbeitung")])
 @bot.tree.command(name="einsatzstatus", description="Ändert den Status eines RP-Einsatzes.")
+@app_commands.choices(neuer_status=[app_commands.Choice(name="Zugewiesen", value="Zugewiesen"), app_commands.Choice(name="Auf Anfahrt", value="Auf Anfahrt"), app_commands.Choice(name="Vor Ort", value="Vor Ort"), app_commands.Choice(name="In Bearbeitung", value="In Bearbeitung")])
 async def einsatzstatus(i, einsatz_id: int, neuer_status: app_commands.Choice[str]):
     if not await staff(i):
         return
