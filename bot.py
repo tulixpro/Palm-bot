@@ -327,7 +327,7 @@ async def move(i, mitglied: discord.Member, kanal: discord.VoiceChannel):
     if not mitglied.voice:
         return await i.response.send_message("Mitglied ist in keinem Sprachkanal.", ephemeral=True)
     await mitglied.move_to(kanal, reason=f"Teamaktion von {i.user}")
-    await i.response.send_message(f"{mitglied.mention} wurde nach {kanal.mention verschoben.")
+    await i.response.send_message(f"{mitglied.mention} wurde nach {kanal.mention} verschoben.")
     await log_to(i.guild, f"{i.user.mention} verschob {mitglied.mention} nach {kanal.mention}")
 
 @bot.tree.command(name="ticketpanel", description="Postet das private Support-Ticket-Panel.")
